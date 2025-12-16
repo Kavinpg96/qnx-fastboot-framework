@@ -1,0 +1,7 @@
+startup-begin
+starting io-pkt-v6-hc
+starting devc-ser8250
+starting devb-mmcsd
+starting screen
+starting io-usb-otg
+startup-end: 12.842 seconds

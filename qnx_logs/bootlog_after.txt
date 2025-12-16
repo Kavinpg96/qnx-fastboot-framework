@@ -1,0 +1,5 @@
+startup-begin
+starting io-pkt-v6-hc
+starting devc-ser8250
+starting screen
+startup-end: 8.317 seconds

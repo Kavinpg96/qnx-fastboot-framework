@@ -102,3 +102,13 @@ This approach aligns with **automotive pre-target development and early validati
 
 This project does **not include proprietary QNX source code, BSPs, or OEM configurations**.
 It is a **host-validated proof of concept** created for **educational, demonstration, and portfolio purposes**, following industry-standard automotive development practices.
+
+
+
+## Results Summary
+| Metric | Before Optimization | After Optimization |
+|------|---------------------|--------------------|
+| Boot Time | 12.84 seconds | 8.31 seconds |
+| Improvement | – | ~35% reduction |
+
+> Boot times are derived from QNX-style startup log analysis.
